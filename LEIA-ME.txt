@@ -1,0 +1,21 @@
+MIGZZ BUDDY — projeto Android
+
+O que faz:
+- Exibe seu avatar PNG transparente por cima de outros aplicativos.
+- Toque no avatar para alternar entre normal e sorrindo.
+- Arraste o avatar para mudar sua posição.
+- Botões para ativar e desativar o mascote.
+
+Como compilar:
+1. Abra esta pasta no Android Studio (PC).
+2. Aguarde a sincronização do Gradle.
+3. Selecione Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. Instale o APK gerado no celular.
+5. Abra Migzz Buddy, toque em Ativar mascote e permita "Aparecer sobre outros apps".
+6. Volte ao app e toque em Ativar mascote novamente.
+
+Observações:
+- As duas imagens originais foram mantidas em PNG com transparência.
+- Este arquivo é o PROJETO-FONTE, não um APK pronto.
+- O Android pode mostrar uma notificação persistente enquanto o mascote estiver ativo.
+- O Android/Samsung pode limitar serviços em segundo plano; se o sistema encerrar o app, abra-o novamente.
